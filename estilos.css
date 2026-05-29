@@ -1,0 +1,632 @@
+/* ======================= */
+/*      estilos.css        */
+/* ======================= */
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat', sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+overflow-x:hidden;
+background:linear-gradient(
+135deg,
+#f1fcfc,
+#f3fafa,
+#f3f7f7
+);
+
+background-size:200% 200%;
+
+animation:fondo 15s ease infinite;
+
+position:relative;
+
+}
+
+/* ======================= */
+/*   FONDO ANIMADO         */
+/* ======================= */
+
+@keyframes fondo{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* CIRCULOS */
+
+.circulo{
+
+position:fixed;
+
+border-radius:10%;
+
+filter:blur(80px);
+
+z-index:-1;
+
+animation:mover 8s infinite alternate;
+
+}
+
+.c1{
+
+width:400px;
+height:300px;
+
+background:#43454655;
+
+top:-80px;
+left:-80px;
+
+}
+
+.c2{
+
+width:350px;
+height:350px;
+
+background:#41872333;
+
+bottom:-100px;
+right:-100px;
+animation-duration:12s;
+
+}
+
+@keyframes mover{
+
+0%{
+transform:translateY(0px);
+}
+
+100%{
+transform:translateY(40px);
+}
+
+}
+
+/* ======================= */
+/*        HEADER           */
+/* ======================= */
+
+.header{
+
+width:100%;
+
+height:170px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:left;
+
+position:relative;
+background-color: aqua;
+
+background:linear-gradient(
+135deg,
+#108183,
+#108183,
+#108183
+);
+backdrop-filter:blur(10px);
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+.btn-wsp{
+    position: fixed;
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    bottom: 30px;
+    right: 30px;
+    background: rgb(0, 66, 128);
+    color: #fff;
+    border-radius: 50px;
+    text-align: center;
+    
+}
+.sec-1{
+    text-align: center;
+}
+.sec-2{
+    text-align: left;
+}
+.sec-3{
+    text-align: right;
+}
+/* LOGO */
+
+.logo{
+
+width:210px;
+
+position:absolute;
+
+left:25px;
+
+}
+
+/* TITULO */
+
+.titulo{
+
+text-align:center;
+
+color:rgb(24, 23, 23);
+
+}
+
+.titulo h1{
+
+font-size:38px;
+
+margin-bottom:8px;
+
+}
+
+.titulo p{
+
+font-size:18px;
+
+}
+
+/* ======================= */
+/*      CONTENEDOR         */
+/* ======================= */
+
+.contenedor{
+    border: rgb(106, 0, 255);
+
+width:40%;
+
+padding:40px 0;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:left;
+
+gap:45px;
+
+}
+
+/* LINKS */
+
+.link{
+
+text-decoration:none;
+
+color:inherit;
+
+display:flex;
+
+justify-content:left;
+
+width:95%;
+
+}
+.link:visited{
+
+color:inherit;
+
+}
+
+.link:hover{
+
+color:inherit;
+
+}
+/* ======================= */
+/*       TARJETAS          */
+/* ======================= */
+
+.tarjeta{
+
+width:760px;
+
+height:110px;
+
+background:rgba(255,255,255,0.18);
+
+backdrop-filter:blur(12px);
+
+display:flex;
+
+align-items:center;
+
+gap:25px;
+
+padding:20px 30px;
+
+/* NUEVA FIGURA */
+
+border:
+20px 60px
+20px 60px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,0.12);
+
+transition:0.4s;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* NUEVA ANIMACION */
+
+.tarjeta:hover{
+
+transform:
+rotate(1deg)
+scale(1.03);
+
+background:rgba(255,255,255,0.28);
+
+}
+
+/* LINEA ANIMADA */
+
+.tarjeta::before{
+
+content:"";
+
+position:absolute;
+
+left:0;
+top:0;
+
+width:0%;
+
+height:200%;
+
+background:rgba(11, 115, 156, 0.15);
+
+transition:0.5s;
+
+}
+
+.tarjeta:hover::before{
+
+width:100%;
+
+}
+
+/* ======================= */
+/*         LOGOS           */
+/* ======================= */
+
+.logo-materia{
+
+width:65px;
+
+height:65px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+transition:0.4s;
+
+z-index:2;
+
+}
+
+.tarjeta:hover .logo-materia{
+
+transform:
+scale(1.1)
+rotate(-6deg);
+
+}
+
+/* ======================= */
+/*         TEXTOS          */
+/* ======================= */
+
+.tarjeta h2{
+
+font-size:24px;
+
+color:rgb(0, 0, 0);
+
+z-index:2;
+
+}
+
+/* ======================= */
+/*       RESPONSIVE        */
+/* ======================= */
+
+@media(max-width:850px){
+
+.logo{
+
+width:90px;
+
+}
+
+.titulo h1{
+
+font-size:24px;
+
+}
+
+.tarjeta{
+
+width:92%;
+
+height:auto;
+
+padding:20px;
+
+}
+
+.tarjeta h2{
+
+font-size:18px;
+
+}
+
+}
+/* ======================= */
+/*     PAGINAS INTERNAS    */
+/* ======================= */
+
+.banner{
+
+width:100%;
+height:170px;
+
+display:flex;
+align-items:left;
+justify-content:center;
+
+position:left;
+
+background:rgba(255,255,255,0.15);
+
+backdrop-filter:blur(10px);
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.logo-materia{
+    width: 60px;
+position: fixed;
+    right: 45px;
+}
+.logo-cobach{
+
+width:120px;
+
+position:absolute;
+
+left:25px;
+
+}
+
+.titulo-banner{
+
+text-align:center;
+
+color:rgb(16, 16, 16);
+
+}
+
+.titulo-banner h1{
+
+font-size:38px;
+
+}
+
+.titulo-banner p{
+
+font-size:18px;
+
+margin-top:10px;
+
+}
+
+.contenedor2{
+
+width:100%;
+
+padding:50px 0;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:left;
+
+gap:25px;
+
+}
+
+.link-caja{
+
+text-decoration:none;
+
+}
+
+.caja{
+
+width:400px;
+
+min-height:80px;
+
+background:rgba(255,255,255,0.18);
+
+backdrop-filter:blur(12px);
+
+display:flex;
+
+justify-content:center;
+
+align-items:left;
+
+padding:20px 20px;
+
+font-size:20px;
+
+font-weight:600;
+
+letter-spacing:1px;
+
+color:rgb(0,0,0);
+
+border :
+50px 50px
+50px 70px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,0.12);
+
+transition:0.4s;
+
+font-family:'Montserrat', sans-serif;
+
+
+/*width:760px;
+
+min-height:90px;
+
+background:rgba(255,255,255,0.18);
+
+backdrop-filter:blur(12px);
+
+display:flex;
+
+justify-content:center;
+
+align-items:left;
+
+padding:20px;
+
+font-size:24px;
+
+color:black;
+
+border-radius:
+20px 60px
+20px 60px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,0.12);
+
+transition:0.4s;*/
+
+}
+
+.caja:hover{
+
+transform:
+rotate(1deg)
+scale(1.03);
+
+background:rgba(255,255,255,0.28);
+
+}
+
+.wave{
+
+display:none;
+
+}
+
+@media(max-width:850px){
+
+.logo-cobach{
+
+width:90px;
+
+}
+
+.titulo-banner h1{
+
+font-size:24px;
+
+}
+
+.caja{
+
+width:92%;
+
+font-size:18px;
+
+}
+
+}
+
+.h2{
+
+font-size: corella;
+}
+/* ======================= */
+/*       PDF IMAGEN        */
+/* ======================= */
+
+.pdf-imagen{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+margin-top:10px;
+margin-bottom:50px;
+
+}
+
+.pdf-imagen img{
+
+width:75%;
+max-width:760px;
+
+border-radius:20px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+/* ======================= */
+/*       RESPONSIVE        */
+/* ======================= */
+
+@media(max-width:850px){
+
+.pdf-imagen img{
+
+width:95%;
+
+}
+
+}
